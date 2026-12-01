@@ -14,7 +14,8 @@ Ce dépôt contient mes travaux dirigés du cours Python & Data Science réalis�
 | [td02](td02_enonce.ipynb) | Introduction à GitHub | ✅ |
 | [td03](td03_enonce.ipynb) | Les bases de Python | ✅ |
 | [td04](td04_enonce.ipynb) | Les fonctions et NumPy | ✅ |
-| [td05](td05_enonce.ipynb) | Matplotlib, dictionnaires et Pandas | ❌ |
+| [td05](td05_enonce.ipynb) | Matplotlib, dictionnaires et Pandas | ✅ |
+| [td06](td06_enonce.ipynb) | Matplotlib, Logique, flux de contrôle et boucles | ✅ |
 
 ## Crédits
 

@@ -17,6 +17,7 @@ Ce dépôt contient mes travaux dirigés du cours Python & Data Science réalis�
 | [td05](td05_enonce.ipynb) | Matplotlib, dictionnaires et Pandas | ✅ |
 | [td06](td06_enonce.ipynb) | Matplotlib, Logique, flux de contrôle et boucles | ✅ |
 | [td07](td07_enonce.ipynb) | Étude de cas et mini-projet 1 | ✅ |
+| [td08](td08_enonce.ipynb) | Pandas : agrégation et transformation | ✅ |
 
 ## Crédits
 
